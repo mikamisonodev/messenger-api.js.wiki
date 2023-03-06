@@ -11,7 +11,7 @@
 | ThreadColorUpdate           | Updated thread color                                      |
 | ThreadEmojiUpdate           | Updated new emoji                                         |
 | ThreadAdminRemove           | A user removed admin to a member                          |
-| ThreadImageUpdate           | simulates a request that will fail on the Websocket level |
+| ThreadImageUpdate           | Thread updated new image                                  |
 | ThreadPollCreate            | Create a new poll                                         |
 | ThreadMemberAdd             | A user added a new member                                 |
 | ThreadAdminAdd              | A user added admin to a member                            |
